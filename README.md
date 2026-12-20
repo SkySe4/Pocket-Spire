@@ -59,4 +59,4 @@ Bu proje geliştirilirken iki yapay zeka aracından farklı aşamalarda destek a
 - **Gemini:** Oyun kurallarının netleştirilip yapılandırılmış teknik promptlara dönüştürülmesi, test sırasında alınan ekran görüntülerinin ve terminal hata çıktılarının (`traceback`) analiz edilip hedefli düzeltme promptlarının hazırlanması, GitHub'a yükleme adımları ve `README.md` dokümantasyonunun oluşturulması için kullanıldı.
 - **Claude (Sonnet 5.5):** Modüler 7 Python dosyasının ve programatik piksel-art yaratık/harita çizimlerinin ilk kod üretimi ile revizyon süreçlerinde (istenmeyen `Layout` özelliğinin kaldırılması, savaş ekranındaki saydamlık/siyah arka plan dikdörtgeni sorununun ve takım boşken kuleye girildiğinde boss savaşında oluşan `AttributeError` çökmesinin giderilmesi) kullanıldı.
 
-Tüm oyun içi testler, hata/UX tespitleri (oyun adının `Pocket Spire` olarak güncellenmesi ve ortalanmış bilgilendirme kutuları dahil) ve GitHub yükleme süreci manuel olarak kontrol edilip doğrulandı.
+Tüm oyun içi testler, hata/UX tespitleri ve GitHub yükleme süreci manuel olarak kontrol edilip doğrulandı.
